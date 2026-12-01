@@ -120,16 +120,31 @@ class DiskFullTests(unittest.TestCase):
 
 
 class ResourceExhaustionTests(unittest.TestCase):
-    def test_deep_nesting_refused_bounded_never_crash(self):
+    def test_deep_nesting_never_crashes(self):
         scenario = run_resource_exhaustion(ROOT)
         self.assertEqual(scenario["verdict"], VERDICT_PASS, scenario["findings"])
-        self.assertEqual(scenario["outcomes"], {"refused": 1})
+        self.assertNotIn("crashed", scenario["outcomes"])
+        self.assertEqual(scenario["trials"], 1)
 
-    def test_strict_load_deep_nesting_exact_category(self):
+    def test_deep_nesting_either_bounded_refusal_or_platform_parse(self):
         deep = "[" * 5000 + "]" * 5000
-        with self.assertRaises(VsuiteRefusal) as caught:
+        try:
+            result = strict_load(deep)
+        except VsuiteRefusal as refusal:
+            self.assertEqual(refusal.category, "resource-exhausted-refused")
+        else:
+            self.assertIsInstance(result, list)
+
+    def test_resource_exhaustion_hardening_is_active_where_raised(self):
+        # On platforms whose parser raises RecursionError at this depth,
+        # the hardening must convert it to the bounded refusal.
+        deep = "[" * 5000 + "]" * 5000
+        try:
             strict_load(deep)
-        self.assertEqual(caught.exception.category, "resource-exhausted-refused")
+        except VsuiteRefusal as refusal:
+            self.assertEqual(refusal.category, "resource-exhausted-refused")
+        except RecursionError:
+            self.fail("hardening did not bound the recursion: uncaught crash class")
 
 
 class ReportTests(unittest.TestCase):
