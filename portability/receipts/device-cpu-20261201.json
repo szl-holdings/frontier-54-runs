@@ -1,0 +1,212 @@
+[
+ {
+  "schema": "szl.frontier-54-runs.portability-witness/v1",
+  "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "measured_at": "2026-12-01T06:06:32.588479+00:00",
+  "machine": {
+   "cpu": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+   "gpu": "UNAVAILABLE",
+   "ram_gb": "UNAVAILABLE"
+  },
+  "target_id": "salad-v4-frontier-r1-bench",
+  "backend": "win64-cpython312-kahan",
+  "score_parity": {
+   "delta_vs_reference": 0.0,
+   "verdict": "PASS"
+  },
+  "timing": {
+   "wall_ms": 0.658
+  },
+  "timing_status": "REPORTED",
+  "hash": "0aec619574b73a6863083a58b9f556bcbaefa2634573d3227e6ed83f5ad8f67e"
+ },
+ {
+  "schema": "szl.frontier-54-runs.portability-witness/v1",
+  "prev_hash": "0aec619574b73a6863083a58b9f556bcbaefa2634573d3227e6ed83f5ad8f67e",
+  "measured_at": "2026-12-01T06:06:32.588479+00:00",
+  "machine": {
+   "cpu": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+   "gpu": "UNAVAILABLE",
+   "ram_gb": "UNAVAILABLE"
+  },
+  "target_id": "salad-v4-frontier-r1-bench",
+  "backend": "win64-cpython312-naive-ltr",
+  "score_parity": {
+   "delta_vs_reference": -1.3322676295501878e-15,
+   "verdict": "PASS"
+  },
+  "timing": {
+   "wall_ms": 0.362
+  },
+  "timing_status": "REPORTED",
+  "hash": "666b5d98b2b03e7d375442140a25f4bb99e59bbb21de85a64a28611fdda1086d"
+ },
+ {
+  "schema": "szl.frontier-54-runs.portability-witness/v1",
+  "prev_hash": "666b5d98b2b03e7d375442140a25f4bb99e59bbb21de85a64a28611fdda1086d",
+  "measured_at": "2026-12-01T06:06:32.603517+00:00",
+  "machine": {
+   "cpu": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+   "gpu": "UNAVAILABLE",
+   "ram_gb": "UNAVAILABLE"
+  },
+  "target_id": "salad-v4-frontier-r1-heldout",
+  "backend": "win64-cpython312-kahan",
+  "score_parity": {
+   "delta_vs_reference": 0.0,
+   "verdict": "PASS"
+  },
+  "timing": {
+   "wall_ms": 0.35
+  },
+  "timing_status": "REPORTED",
+  "hash": "f88ca1d9e63113645952c747b779f9202c8bdadd9addc4248d37e27a6f4ac6a8"
+ },
+ {
+  "schema": "szl.frontier-54-runs.portability-witness/v1",
+  "prev_hash": "f88ca1d9e63113645952c747b779f9202c8bdadd9addc4248d37e27a6f4ac6a8",
+  "measured_at": "2026-12-01T06:06:32.603517+00:00",
+  "machine": {
+   "cpu": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+   "gpu": "UNAVAILABLE",
+   "ram_gb": "UNAVAILABLE"
+  },
+  "target_id": "salad-v4-frontier-r1-heldout",
+  "backend": "win64-cpython312-naive-ltr",
+  "score_parity": {
+   "delta_vs_reference": 0.0,
+   "verdict": "PASS"
+  },
+  "timing": {
+   "wall_ms": 0.218
+  },
+  "timing_status": "REPORTED",
+  "hash": "a8614ec9869a0885e80f60837b575b79899be855ca0e1bb84940b06c6a1d655b"
+ },
+ {
+  "schema": "szl.frontier-54-runs.portability-witness/v1",
+  "prev_hash": "a8614ec9869a0885e80f60837b575b79899be855ca0e1bb84940b06c6a1d655b",
+  "measured_at": "2026-12-01T06:06:32.637154+00:00",
+  "machine": {
+   "cpu": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+   "gpu": "UNAVAILABLE",
+   "ram_gb": "UNAVAILABLE"
+  },
+  "target_id": "salad-v4-frontier-r1-provingground",
+  "backend": "win64-cpython312-kahan",
+  "score_parity": {
+   "delta_vs_reference": 0.0,
+   "verdict": "PASS"
+  },
+  "timing": {
+   "wall_ms": 10.501
+  },
+  "timing_status": "REPORTED",
+  "hash": "367337f55abcb405b6bf96b00f8215ca3b1e1f1eb6fde92ba17dc0b91f9b0bfb"
+ },
+ {
+  "schema": "szl.frontier-54-runs.portability-witness/v1",
+  "prev_hash": "367337f55abcb405b6bf96b00f8215ca3b1e1f1eb6fde92ba17dc0b91f9b0bfb",
+  "measured_at": "2026-12-01T06:06:32.645299+00:00",
+  "machine": {
+   "cpu": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+   "gpu": "UNAVAILABLE",
+   "ram_gb": "UNAVAILABLE"
+  },
+  "target_id": "salad-v4-frontier-r1-provingground",
+  "backend": "win64-cpython312-naive-ltr",
+  "score_parity": {
+   "delta_vs_reference": -1.0125233984581428e-13,
+   "verdict": "PASS"
+  },
+  "timing": {
+   "wall_ms": 6.629
+  },
+  "timing_status": "REPORTED",
+  "hash": "20201ee1874bbff4a586287d3c7b8387d6b056724ca07fc582632c4ea46a1175"
+ },
+ {
+  "schema": "szl.frontier-54-runs.portability-witness/v1",
+  "prev_hash": "20201ee1874bbff4a586287d3c7b8387d6b056724ca07fc582632c4ea46a1175",
+  "measured_at": "2026-12-01T06:06:32.661870+00:00",
+  "machine": {
+   "cpu": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+   "gpu": "UNAVAILABLE",
+   "ram_gb": "UNAVAILABLE"
+  },
+  "target_id": "salad-v5-frontier-r1-bench",
+  "backend": "win64-cpython312-kahan",
+  "score_parity": {
+   "delta_vs_reference": 0.0,
+   "verdict": "PASS"
+  },
+  "timing": {
+   "wall_ms": 0.55
+  },
+  "timing_status": "REPORTED",
+  "hash": "58b8eeb35747d8ffaf7578ecfef40e740542f3672fa8b1b9dcd60e21b884b418"
+ },
+ {
+  "schema": "szl.frontier-54-runs.portability-witness/v1",
+  "prev_hash": "58b8eeb35747d8ffaf7578ecfef40e740542f3672fa8b1b9dcd60e21b884b418",
+  "measured_at": "2026-12-01T06:06:32.661870+00:00",
+  "machine": {
+   "cpu": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+   "gpu": "UNAVAILABLE",
+   "ram_gb": "UNAVAILABLE"
+  },
+  "target_id": "salad-v5-frontier-r1-bench",
+  "backend": "win64-cpython312-naive-ltr",
+  "score_parity": {
+   "delta_vs_reference": -4.440892098500626e-15,
+   "verdict": "PASS"
+  },
+  "timing": {
+   "wall_ms": 0.347
+  },
+  "timing_status": "REPORTED",
+  "hash": "f618c32a8d30d48944393ad01da396e39496c3d0e7b4c80cf70d3a1d76e2132a"
+ },
+ {
+  "schema": "szl.frontier-54-runs.portability-witness/v1",
+  "prev_hash": "f618c32a8d30d48944393ad01da396e39496c3d0e7b4c80cf70d3a1d76e2132a",
+  "measured_at": "2026-12-01T06:06:32.677485+00:00",
+  "machine": {
+   "cpu": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+   "gpu": "UNAVAILABLE",
+   "ram_gb": "UNAVAILABLE"
+  },
+  "target_id": "salad-v5-frontier-r1-heldout",
+  "backend": "win64-cpython312-kahan",
+  "score_parity": {
+   "delta_vs_reference": 0.0,
+   "verdict": "PASS"
+  },
+  "timing": {
+   "wall_ms": 0.358
+  },
+  "timing_status": "REPORTED",
+  "hash": "df8740e524e0a28b5c1e0df89114ce21da009b819b7ac9a35f0707b6234b05b8"
+ },
+ {
+  "schema": "szl.frontier-54-runs.portability-witness/v1",
+  "prev_hash": "df8740e524e0a28b5c1e0df89114ce21da009b819b7ac9a35f0707b6234b05b8",
+  "measured_at": "2026-12-01T06:06:32.677485+00:00",
+  "machine": {
+   "cpu": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+   "gpu": "UNAVAILABLE",
+   "ram_gb": "UNAVAILABLE"
+  },
+  "target_id": "salad-v5-frontier-r1-heldout",
+  "backend": "win64-cpython312-naive-ltr",
+  "score_parity": {
+   "delta_vs_reference": -1.7763568394002505e-15,
+   "verdict": "PASS"
+  },
+  "timing": {
+   "wall_ms": 0.222
+  },
+  "timing_status": "REPORTED",
+  "hash": "69929c7bd3c3cd586f06dba15f9319bc7ff4d820fcdcef9d6f60f01eba67d1d8"
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "schema": "szl.frontier-54-runs.portability/v1",
+  "target_id": "salad-v4-frontier-r1-bench",
+  "operator": "acc-reduce-v1",
+  "eval_id": "salad-v4-frontier-r1-bench",
+  "dtype": "float64",
+  "tolerance": 1e-12,
+  "seed": 5401,
+  "dataset_digest": "6042c8dc20e054eb474a51af40aab4132e1331bf7ea4a55c34dc794f4cf8a2c4"
+ },
+ {
+  "schema": "szl.frontier-54-runs.portability/v1",
+  "target_id": "salad-v4-frontier-r1-heldout",
+  "operator": "acc-reduce-v1",
+  "eval_id": "salad-v4-frontier-r1-heldout",
+  "dtype": "float64",
+  "tolerance": 1e-12,
+  "seed": 5401,
+  "dataset_digest": "3ff6b70986ee11107e6281cd89e4c701ab8a9b34e4b5f6ce23f2028ac1b9681a"
+ },
+ {
+  "schema": "szl.frontier-54-runs.portability/v1",
+  "target_id": "salad-v4-frontier-r1-provingground",
+  "operator": "acc-reduce-v1",
+  "eval_id": "salad-v4-frontier-r1-provingground",
+  "dtype": "float64",
+  "tolerance": 1e-12,
+  "seed": 5401,
+  "dataset_digest": "28a4d728c189fcfa503391fe429d7767ea0a89f69f702b8639da8e07bc722efe"
+ },
+ {
+  "schema": "szl.frontier-54-runs.portability/v1",
+  "target_id": "salad-v5-frontier-r1-bench",
+  "operator": "acc-reduce-v1",
+  "eval_id": "salad-v5-frontier-r1-bench",
+  "dtype": "float64",
+  "tolerance": 1e-12,
+  "seed": 5401,
+  "dataset_digest": "fa32346e1ce568558cc6177a1aee4d007cd1a4b319af91b7a87d80df26521d3f"
+ },
+ {
+  "schema": "szl.frontier-54-runs.portability/v1",
+  "target_id": "salad-v5-frontier-r1-heldout",
+  "operator": "acc-reduce-v1",
+  "eval_id": "salad-v5-frontier-r1-heldout",
+  "dtype": "float64",
+  "tolerance": 1e-12,
+  "seed": 5401,
+  "dataset_digest": "8695c0d841571bb3963cce15ae8eb7be81299bd6b8f5a8480b176cfe88ffa389"
+ }
+]
