@@ -35,3 +35,5 @@ jobs:
               json.loads(path.read_text(encoding="utf-8-sig"))
           print(f"Validated {len(python_files)} Python and {len(json_files)} JSON files")
           PY
+      - name: Run FA4/TK portability contract tests
+        run: python -I -B -m unittest discover -s tests -v
