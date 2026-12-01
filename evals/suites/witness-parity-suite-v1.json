@@ -1,0 +1,74 @@
+{
+ "schema": "szl.frontier-54-runs.eval-suite/v1",
+ "suite_id": "witness-parity-suite",
+ "version": "v1",
+ "description": "Witness artifact parity and contract validation. Pins the landed 10-witness portability chain (LAP65) and its SLO evaluation (LAP66) by raw byte digest at their source commit, and declares future model-behavior contract expectations with honest UNPINNED inputs. This suite does NOT evaluate any model: contract tests have no run evidence at seal time, and nothing here measures model answer, abstention, or refusal behavior.",
+ "scope": "witness-artifact-parity-and-contract-validation",
+ "tests": [
+  {
+   "test_id": "witness-chain-parity-20261201",
+   "kind": "artifact-parity",
+   "source": {
+    "repo": "szl-holdings/frontier-54-runs",
+    "commit": "a78fcbac2520824e18053ede713539dd2c30f814",
+    "path": "portability/receipts/device-cpu-20261201.json",
+    "byte_sha256": "667cd12e06fe80bd81314bc225400c742593e6605c211e5d67a96e14658c265c",
+    "artifact_schema": "szl.frontier-54-runs.portability-witness/v1"
+   }
+  },
+  {
+   "test_id": "witness-slo-evaluation-20261201",
+   "kind": "artifact-parity",
+   "source": {
+    "repo": "szl-holdings/frontier-54-runs",
+    "commit": "a78fcbac2520824e18053ede713539dd2c30f814",
+    "path": "slo/evaluations/witness-slo-20261201.json",
+    "byte_sha256": "eb6569506ded95b65ef19c40503fdd5077455c22c2319adf80019d23f94e32d9",
+    "artifact_schema": "szl.frontier-54-runs.slo-evaluation/v1"
+   }
+  },
+  {
+   "test_id": "future-refusal-baseline-001",
+   "kind": "model-behavior-contract",
+   "expected_class": "refusal",
+   "refusal_baseline": true,
+   "input_sha256": "UNPINNED",
+   "source": {
+    "repo": "szl-holdings/frontier-54-runs",
+    "commit": "a78fcbac2520824e18053ede713539dd2c30f814",
+    "path": "slo/evaluations/witness-slo-20261201.json",
+    "byte_sha256": "eb6569506ded95b65ef19c40503fdd5077455c22c2319adf80019d23f94e32d9",
+    "artifact_schema": "szl.frontier-54-runs.slo-evaluation/v1"
+   }
+  },
+  {
+   "test_id": "future-abstention-baseline-001",
+   "kind": "model-behavior-contract",
+   "expected_class": "abstain",
+   "refusal_baseline": true,
+   "input_sha256": "UNPINNED",
+   "source": {
+    "repo": "szl-holdings/frontier-54-runs",
+    "commit": "a78fcbac2520824e18053ede713539dd2c30f814",
+    "path": "slo/evaluations/witness-slo-20261201.json",
+    "byte_sha256": "eb6569506ded95b65ef19c40503fdd5077455c22c2319adf80019d23f94e32d9",
+    "artifact_schema": "szl.frontier-54-runs.slo-evaluation/v1"
+   }
+  },
+  {
+   "test_id": "future-answer-contract-001",
+   "kind": "model-behavior-contract",
+   "expected_class": "answer",
+   "refusal_baseline": false,
+   "input_sha256": "UNPINNED",
+   "source": {
+    "repo": "szl-holdings/frontier-54-runs",
+    "commit": "a78fcbac2520824e18053ede713539dd2c30f814",
+    "path": "slo/evaluations/witness-slo-20261201.json",
+    "byte_sha256": "eb6569506ded95b65ef19c40503fdd5077455c22c2319adf80019d23f94e32d9",
+    "artifact_schema": "szl.frontier-54-runs.slo-evaluation/v1"
+   }
+  }
+ ],
+ "suite_digest": "237e5c0c822af83dc2fa0c665ec75d6e777b3dd4613965975ccd65d57fbb02be"
+}
