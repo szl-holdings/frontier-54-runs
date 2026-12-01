@@ -1,0 +1,822 @@
+{
+ "generated_utc": "2026-12-01T22:05:04Z",
+ "measured_by": "owner device rail betterwithage, gh owner-authed (stephenlutar2-hash), OUROBOROS LAP 70-F",
+ "scope": "all 100 szl-holdings repos via gh repo list; file presence via contents API (SECURITY.md, CODEOWNERS); archived via gh repo view isArchived (measured for the 7 gap repos without files; covered repos classified by file presence); open PRs via gh pr list for the 17 gap repos (t2_pr_open = open PR on branch prod-grade/t2-20261201 or adding SECURITY.md/CODEOWNERS)",
+ "template": {
+  "security_sha256": "723e21aad82c0b62fbecf8050af5ff8a21fef623708e5e81bf3b7ce0d8afeca0",
+  "codeowners_sha256": "5e0886cb0998da3baa0bc541053778c3f145be7f54f955483cbf3873a9d16939"
+ },
+ "rows": [
+  {
+   "name": "a11oy",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-brand",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "platform",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "nexus",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-quant-witness",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-trust",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-lake",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-quant",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": ".github",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "pentagi",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-atelier",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-verified-frontier",
+   "archived": false,
+   "security": false,
+   "codeowners": false,
+   "t2_pr_open": false,
+   "other_prs_open": true
+  },
+  {
+   "name": "frontier-54-runs",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "yarqa",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "anatomy",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-typesafe-triage",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "holographic-unify",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "curation-atlas",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-command-center",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-router",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-khipu",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "frontier-unification",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-paskay",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-redteam",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "memory-covenant-spec",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "khipu-hologram",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-warehouse",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-vertical-portal",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-hatun-conformance",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-tinkuy",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-attestation",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-capability-ledger",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "estate-cards",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-portal",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "rosie",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "amaru",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "sentra",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "frontier-console",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "puzzle-frontier",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-khipu-scholar",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "vgl-cold-replay",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-muhu-frontier",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-humanitarian-causal-twin",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "lean-rlvr-proving-ground",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-asset-registry",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "alloyscape-estate-backup",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "acoustic-validation",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-specdecode",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-acoustic-research",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "conformance-corpus",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "alloyscape-sandbox-artifex",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "alloyscape-sandbox-pliny",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "alloyscape-sandbox-forge",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "release-gate-fixture",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-microscopy-pilot",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szlholdings.com",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-ops-runbook",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "counsel",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-live-eval",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-ledger",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-data-core",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-eval-harness",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-abstention-frontier",
+   "archived": false,
+   "security": false,
+   "codeowners": false,
+   "t2_pr_open": true,
+   "other_prs_open": false
+  },
+  {
+   "name": "frontier-55-runs",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-inference-gateway",
+   "archived": false,
+   "security": false,
+   "codeowners": false,
+   "t2_pr_open": true,
+   "other_prs_open": false
+  },
+  {
+   "name": "wink-observatory",
+   "archived": false,
+   "security": false,
+   "codeowners": false,
+   "t2_pr_open": true,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-cram",
+   "archived": false,
+   "security": true,
+   "codeowners": false,
+   "t2_pr_open": true,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-kernel-attest",
+   "archived": false,
+   "security": true,
+   "codeowners": false,
+   "t2_pr_open": true,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-energy-mcp",
+   "archived": false,
+   "security": true,
+   "codeowners": false,
+   "t2_pr_open": true,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-repo-template",
+   "archived": false,
+   "security": true,
+   "codeowners": false,
+   "t2_pr_open": true,
+   "other_prs_open": false
+  },
+  {
+   "name": "agents-studio",
+   "archived": false,
+   "security": true,
+   "codeowners": false,
+   "t2_pr_open": true,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-evidence-core",
+   "archived": false,
+   "security": true,
+   "codeowners": false,
+   "t2_pr_open": true,
+   "other_prs_open": false
+  },
+  {
+   "name": "a11oy-net",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-kernels",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-forge",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-seismic-review",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-gpu-bridge",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szlholdings-si",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-command-lab",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "killinchu",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-ouroboros",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-formulas",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-invariants",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-ci-witness",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "immune-lattice",
+   "archived": true,
+   "security": false,
+   "codeowners": false,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "lambda-gate-holo",
+   "archived": true,
+   "security": false,
+   "codeowners": false,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "khipu-sda-core",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "governed-norm-holo",
+   "archived": true,
+   "security": false,
+   "codeowners": false,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "energy-attest-holo",
+   "archived": true,
+   "security": false,
+   "codeowners": false,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "receipt-chain-live",
+   "archived": true,
+   "security": false,
+   "codeowners": false,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "khipu-consensus",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-provctl-live",
+   "archived": true,
+   "security": false,
+   "codeowners": false,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "khipu-x1",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "evidence-doctrine",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-provctl",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-receipt",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-runbook-catalog",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "szl-second-brain",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "ayllu",
+   "archived": false,
+   "security": true,
+   "codeowners": true,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  },
+  {
+   "name": "cosmos",
+   "archived": true,
+   "security": false,
+   "codeowners": false,
+   "t2_pr_open": false,
+   "other_prs_open": false
+  }
+ ],
+ "verdict": "FAIL",
+ "counts": {
+  "covered": 83,
+  "archived-frozen": 7,
+  "sibling-covered": 9,
+  "blocked-gap": 1,
+  "uncovered-writable": 0
+ },
+ "failing_gaps": [
+  "szl-verified-frontier"
+ ]
+}
