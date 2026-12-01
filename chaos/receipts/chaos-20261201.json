@@ -1,6 +1,6 @@
 {
  "schema": "szl.frontier-54-runs.chaos-report/v1",
- "ran_at": "2026-12-01T16:20:28+00:00",
+ "ran_at": "2026-12-01T16:23:00+00:00",
  "machine": {
   "cpu": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
   "python": "3.12.10",
@@ -51,7 +51,7 @@
   },
   {
    "scenario_id": "resource-exhaustion",
-   "description": "Deeply nested JSON input must be refused bounded (resource-exhausted-refused), never an uncaught crash.",
+   "description": "Deeply nested JSON input must either be refused bounded (resource-exhausted-refused, where the platform parser raises RecursionError) or parsed bounded by the platform parser; never an uncaught crash.",
    "trials": 1,
    "outcomes": {
     "refused": 1
