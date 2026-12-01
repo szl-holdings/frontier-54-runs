@@ -55,9 +55,9 @@ content-addressed artifacts that must accompany any model claim:
 
 - `evals/versioned_suite.py`: the governance module (stdlib-only).
 - `evals/suites/witness-parity-suite-v1.json`: the sealed suite spec
-  (digest `237e5c0c822af83dc2fa0c665ec75d6e777b3dd4613965975ccd65d57fbb02be`).
+  (digest `aa86a8a7b0f981f82948b012147affdb37ce94f277750151602c60d6a0cae102`).
 - `evals/suites/witness-parity-suite-v1.sealed-manifest.json`: the
-  chained manifest (head `b438187e69440d328501fef4a91b0c60ac704a450ef89a0428221c2dc8a6fd45`).
+  chained manifest (head `f7bf1e5a7b0fdead1867e45dc5344d61b3faef33fb053acd5d99d2b399b183f3`).
 - `tests/test_versioned_suite.py`: positive and adversarial contract
   tests; every rule negative-tested with the exact refusal category
   asserted; CI re-verifies the landed suite, manifest, and artifact
