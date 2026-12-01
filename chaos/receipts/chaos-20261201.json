@@ -1,0 +1,66 @@
+{
+ "schema": "szl.frontier-54-runs.chaos-report/v1",
+ "ran_at": "2026-12-01T16:20:28+00:00",
+ "machine": {
+  "cpu": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+  "python": "3.12.10",
+  "os_name": "nt",
+  "platform": "Windows-11-10.0.26200-SP0"
+ },
+ "scenarios": [
+  {
+   "scenario_id": "corrupt-artifact-campaign",
+   "description": "Deterministic raw-byte and semantic mutations against the landed verify paths; every trial must be refused fail-closed.",
+   "trials": 30,
+   "outcomes": {
+    "refused": 29,
+    "equivalent-accepted": 1
+   },
+   "verdict": "PASS",
+   "findings": []
+  },
+  {
+   "scenario_id": "byte-reencoding-equivalence",
+   "description": "Semantically identical re-encodings must verify unchanged (content-addressed digest contract).",
+   "trials": 3,
+   "outcomes": {
+    "equivalent-accepted": 3
+   },
+   "verdict": "PASS",
+   "findings": []
+  },
+  {
+   "scenario_id": "network-partition-guard",
+   "description": "Socket construction blocked; positive control must fire; the landed module surface must run with zero socket hits (the no-network claim, proven structurally under partition).",
+   "trials": 2,
+   "outcomes": {
+    "refused": 2
+   },
+   "verdict": "PASS",
+   "findings": []
+  },
+  {
+   "scenario_id": "disk-full-write-path",
+   "description": "Injected ENOSPC on write paths: report writing fails closed with no partial artifact; positive control writes cleanly; the landed modules have no write paths of their own (structural note).",
+   "trials": 4,
+   "outcomes": {
+    "refused": 4
+   },
+   "verdict": "PASS",
+   "findings": []
+  },
+  {
+   "scenario_id": "resource-exhaustion",
+   "description": "Deeply nested JSON input must be refused bounded (resource-exhausted-refused), never an uncaught crash.",
+   "trials": 1,
+   "outcomes": {
+    "refused": 1
+   },
+   "verdict": "PASS",
+   "findings": []
+  }
+ ],
+ "verdict": "PASS",
+ "verdict_computed": true,
+ "performance_claims": false
+}
