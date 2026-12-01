@@ -1,0 +1,20 @@
+{
+ "slo": {
+  "schema": "szl.frontier-54-runs.slo/v1",
+  "slo_id": "witness-verification-pass-v1",
+  "indicator": "portability-witness-verdicts",
+  "target": 0.99,
+  "window_hours": 720.0
+ },
+ "evaluation": {
+  "schema": "szl.frontier-54-runs.slo-evaluation/v1",
+  "slo_id": "witness-verification-pass-v1",
+  "events_total": 10,
+  "events_bad": 0,
+  "observed_bad_ratio": 0.0,
+  "budget": 0.010000000000000009,
+  "budget_consumed_ratio": 0.0,
+  "burn_rate": 0.0,
+  "status": "EVALUATED"
+ }
+}
