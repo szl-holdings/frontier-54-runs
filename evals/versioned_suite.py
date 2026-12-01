@@ -69,6 +69,12 @@ The held sibling lane szl-abstention-frontier is NOT touched, imported,
 superseded, or certified by anything here; abstention behavior research
 remains sibling-owned.
 
+Chaos-found hardening (LAP 69-F, disclosed): RecursionError from
+pathological nesting depth is converted to a bounded refusal
+(resource-exhausted-refused) in strict_load and canonical_bytes; the
+uncaught-crash class was found by the LAP 69-F chaos harness campaign
+and is negative-tested there.
+
 This module is stdlib-only, performs no network calls, and changes no
 existing file or behavior. Advisory never gates; the owner gates execution.
 """
@@ -152,10 +158,15 @@ def canonical_bytes(obj):
     Non-finite numbers are refused by allow_nan=False. This documented form
     is the ONLY bytes input to any digest in this module (invariant 4).
     """
-    return json.dumps(
-        obj, sort_keys=True, separators=(",", ":"),
-        ensure_ascii=False, allow_nan=False,
-    ).encode("utf-8")
+    try:
+        return json.dumps(
+            obj, sort_keys=True, separators=(",", ":"),
+            ensure_ascii=False, allow_nan=False,
+        ).encode("utf-8")
+    except RecursionError as exc:
+        raise VsuiteRefusal(
+            "resource-exhausted-refused",
+            "pathological nesting depth refused bounded") from None
 
 
 def sha256_hex(data):
@@ -196,6 +207,10 @@ def strict_load(data):
             text, object_pairs_hook=_dup_key_guard, parse_constant=_constant_guard)
     except json.JSONDecodeError as exc:
         raise VsuiteRefusal("malformed-json", str(exc)) from None
+    except RecursionError as exc:
+        raise VsuiteRefusal(
+            "resource-exhausted-refused",
+            "pathological nesting depth refused bounded") from None
 
 
 def _require_object(obj, keys, category, detail=""):
