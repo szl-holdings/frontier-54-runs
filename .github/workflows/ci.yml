@@ -41,3 +41,5 @@ jobs:
         run: python -m governance.secrets_hygiene --scan-tree
       - name: Secrets receipt validation (valid is not clean)
         run: python -m governance.secrets_hygiene --validate-receipt governance/receipts/secrets-estate-20261202.json
+      - name: Estate drift receipt validation (valid is not clean)
+        run: python -m governance.estate_drift --validate-receipt governance/receipts/estate-drift-20261202.json

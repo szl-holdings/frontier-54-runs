@@ -1,0 +1,849 @@
+{
+  "schema_version": 1,
+  "gate_id": "szl-estate-drift-v1",
+  "policy_version": "lap73-f-v1",
+  "run_id": "lap73f-20261202T102542Z",
+  "org_total": 199,
+  "baseline_total": 100,
+  "scope": {
+    "common": 100,
+    "additions": [
+      "ChaskaLLM",
+      "YARQA-ATTN",
+      "a-11-oy.github.io",
+      "a11oy-factory",
+      "a11oy-ghsa-hch6-g4gg-wvv2",
+      "aifor-science-protocol",
+      "ayllu-hf-space",
+      "ci-witness-action",
+      "david-leads",
+      "developers",
+      "docs-site",
+      "evidence-studio",
+      "evidence-typed-formula-governance",
+      "fail-closed-governed-ai-services",
+      "formal-ai-underwriting",
+      "frontier-bench",
+      "frontier-compass",
+      "gdw-frontier",
+      "governance-as-code",
+      "governed-inference-meter",
+      "governed-receipt-spec",
+      "hatun-mcp",
+      "immune",
+      "khipu-lab",
+      "khipu-pages",
+      "killinchu-ghsa-x4vh-8v6w-fg2m",
+      "lean-kernel",
+      "lutar-lean",
+      "lyte-lattice",
+      "lyte-services",
+      "ouroboros",
+      "pitch-collateral",
+      "puriq-live",
+      "quant-curve",
+      "registry-mirror",
+      "retrieval-bench",
+      "scientific-evidence-gate",
+      "sda",
+      "szl-billing",
+      "szl-block-kv",
+      "szl-blocked",
+      "szl-build-env",
+      "szl-calibration",
+      "szl-constellation",
+      "szl-cookbook",
+      "szl-crosscheck",
+      "szl-defensive-control-plane",
+      "szl-doctrine",
+      "szl-drift",
+      "szl-eclipse",
+      "szl-energy-attest",
+      "szl-engine-bench",
+      "szl-estate-os",
+      "szl-evidence-litellm",
+      "szl-evidence-mandate",
+      "szl-experiments",
+      "szl-fleet-overlay",
+      "szl-formula-ledger",
+      "szl-frontier",
+      "szl-gov",
+      "szl-governed-norm",
+      "szl-govsign",
+      "szl-guardrail-receipt",
+      "szl-hf-frontier",
+      "szl-holdings.github.io",
+      "szl-kernels-live",
+      "szl-lambda-gate",
+      "szl-maskmod",
+      "szl-mesh",
+      "szl-nemo",
+      "szl-openshell-receipts",
+      "szl-org-health",
+      "szl-organ-integrity",
+      "szl-otel-mesh",
+      "szl-papers",
+      "szl-pin",
+      "szl-platform",
+      "szl-quant-bench",
+      "szl-real-estate",
+      "szl-receipt-attn",
+      "szl-retrieval-bench",
+      "szl-safe-stack",
+      "szl-science-forum-corpus",
+      "szl-serve",
+      "szl-showcase",
+      "szl-skills",
+      "szl-skills-ghsa-7gvv-whrr-6q3x",
+      "szl-sovereign-os",
+      "szl-substrate",
+      "szl-telemetry",
+      "szl-uds-deployment",
+      "szl-v14",
+      "szl-vertical-forge",
+      "szl-wave1-report",
+      "the-grid",
+      "uds-bundles",
+      "vertical-services",
+      "vsp-otel",
+      "warhacker-demo"
+    ],
+    "removals": [],
+    "additions_count": 99,
+    "removals_count": 0
+  },
+  "controls": {
+    "secret_scanning_enabled": 100,
+    "push_protection_enabled": 93,
+    "api_errors": [],
+    "error_count": 0
+  },
+  "repos_checked": {
+    ".github": {
+      "repo": ".github",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "a11oy": {
+      "repo": "a11oy",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "a11oy-net": {
+      "repo": "a11oy-net",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "acoustic-validation": {
+      "repo": "acoustic-validation",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "agents-studio": {
+      "repo": "agents-studio",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "alloyscape-estate-backup": {
+      "repo": "alloyscape-estate-backup",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "alloyscape-sandbox-artifex": {
+      "repo": "alloyscape-sandbox-artifex",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "alloyscape-sandbox-forge": {
+      "repo": "alloyscape-sandbox-forge",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "alloyscape-sandbox-pliny": {
+      "repo": "alloyscape-sandbox-pliny",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "amaru": {
+      "repo": "amaru",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "anatomy": {
+      "repo": "anatomy",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "ayllu": {
+      "repo": "ayllu",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "conformance-corpus": {
+      "repo": "conformance-corpus",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "cosmos": {
+      "repo": "cosmos",
+      "archived": true,
+      "secret_scanning": "enabled",
+      "push_protection": "disabled",
+      "api_status": "ok"
+    },
+    "counsel": {
+      "repo": "counsel",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "curation-atlas": {
+      "repo": "curation-atlas",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "energy-attest-holo": {
+      "repo": "energy-attest-holo",
+      "archived": true,
+      "secret_scanning": "enabled",
+      "push_protection": "disabled",
+      "api_status": "ok"
+    },
+    "estate-cards": {
+      "repo": "estate-cards",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "evidence-doctrine": {
+      "repo": "evidence-doctrine",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "frontier-54-runs": {
+      "repo": "frontier-54-runs",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "frontier-55-runs": {
+      "repo": "frontier-55-runs",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "frontier-console": {
+      "repo": "frontier-console",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "frontier-unification": {
+      "repo": "frontier-unification",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "governed-norm-holo": {
+      "repo": "governed-norm-holo",
+      "archived": true,
+      "secret_scanning": "enabled",
+      "push_protection": "disabled",
+      "api_status": "ok"
+    },
+    "holographic-unify": {
+      "repo": "holographic-unify",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "immune-lattice": {
+      "repo": "immune-lattice",
+      "archived": true,
+      "secret_scanning": "enabled",
+      "push_protection": "disabled",
+      "api_status": "ok"
+    },
+    "khipu-consensus": {
+      "repo": "khipu-consensus",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "khipu-hologram": {
+      "repo": "khipu-hologram",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "khipu-sda-core": {
+      "repo": "khipu-sda-core",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "khipu-x1": {
+      "repo": "khipu-x1",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "killinchu": {
+      "repo": "killinchu",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "lambda-gate-holo": {
+      "repo": "lambda-gate-holo",
+      "archived": true,
+      "secret_scanning": "enabled",
+      "push_protection": "disabled",
+      "api_status": "ok"
+    },
+    "lean-rlvr-proving-ground": {
+      "repo": "lean-rlvr-proving-ground",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "memory-covenant-spec": {
+      "repo": "memory-covenant-spec",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "nexus": {
+      "repo": "nexus",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "pentagi": {
+      "repo": "pentagi",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "platform": {
+      "repo": "platform",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "puzzle-frontier": {
+      "repo": "puzzle-frontier",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "receipt-chain-live": {
+      "repo": "receipt-chain-live",
+      "archived": true,
+      "secret_scanning": "enabled",
+      "push_protection": "disabled",
+      "api_status": "ok"
+    },
+    "release-gate-fixture": {
+      "repo": "release-gate-fixture",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "rosie": {
+      "repo": "rosie",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "sentra": {
+      "repo": "sentra",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-abstention-frontier": {
+      "repo": "szl-abstention-frontier",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-acoustic-research": {
+      "repo": "szl-acoustic-research",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-asset-registry": {
+      "repo": "szl-asset-registry",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-atelier": {
+      "repo": "szl-atelier",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-attestation": {
+      "repo": "szl-attestation",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-brand": {
+      "repo": "szl-brand",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-capability-ledger": {
+      "repo": "szl-capability-ledger",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-ci-witness": {
+      "repo": "szl-ci-witness",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-command-center": {
+      "repo": "szl-command-center",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-command-lab": {
+      "repo": "szl-command-lab",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-cram": {
+      "repo": "szl-cram",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-data-core": {
+      "repo": "szl-data-core",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-energy-mcp": {
+      "repo": "szl-energy-mcp",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-eval-harness": {
+      "repo": "szl-eval-harness",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-evidence-core": {
+      "repo": "szl-evidence-core",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-forge": {
+      "repo": "szl-forge",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-formulas": {
+      "repo": "szl-formulas",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-gpu-bridge": {
+      "repo": "szl-gpu-bridge",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-hatun-conformance": {
+      "repo": "szl-hatun-conformance",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-humanitarian-causal-twin": {
+      "repo": "szl-humanitarian-causal-twin",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-inference-gateway": {
+      "repo": "szl-inference-gateway",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-invariants": {
+      "repo": "szl-invariants",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-kernel-attest": {
+      "repo": "szl-kernel-attest",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-kernels": {
+      "repo": "szl-kernels",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-khipu": {
+      "repo": "szl-khipu",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-khipu-scholar": {
+      "repo": "szl-khipu-scholar",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-lake": {
+      "repo": "szl-lake",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-ledger": {
+      "repo": "szl-ledger",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-live-eval": {
+      "repo": "szl-live-eval",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-microscopy-pilot": {
+      "repo": "szl-microscopy-pilot",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-muhu-frontier": {
+      "repo": "szl-muhu-frontier",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-ops-runbook": {
+      "repo": "szl-ops-runbook",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-ouroboros": {
+      "repo": "szl-ouroboros",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-paskay": {
+      "repo": "szl-paskay",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-portal": {
+      "repo": "szl-portal",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-provctl": {
+      "repo": "szl-provctl",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-provctl-live": {
+      "repo": "szl-provctl-live",
+      "archived": true,
+      "secret_scanning": "enabled",
+      "push_protection": "disabled",
+      "api_status": "ok"
+    },
+    "szl-quant": {
+      "repo": "szl-quant",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-quant-witness": {
+      "repo": "szl-quant-witness",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-receipt": {
+      "repo": "szl-receipt",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-redteam": {
+      "repo": "szl-redteam",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-repo-template": {
+      "repo": "szl-repo-template",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-router": {
+      "repo": "szl-router",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-runbook-catalog": {
+      "repo": "szl-runbook-catalog",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-second-brain": {
+      "repo": "szl-second-brain",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-seismic-review": {
+      "repo": "szl-seismic-review",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-specdecode": {
+      "repo": "szl-specdecode",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-tinkuy": {
+      "repo": "szl-tinkuy",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-trust": {
+      "repo": "szl-trust",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-typesafe-triage": {
+      "repo": "szl-typesafe-triage",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-verified-frontier": {
+      "repo": "szl-verified-frontier",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-vertical-portal": {
+      "repo": "szl-vertical-portal",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szl-warehouse": {
+      "repo": "szl-warehouse",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szlholdings-si": {
+      "repo": "szlholdings-si",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "szlholdings.com": {
+      "repo": "szlholdings.com",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "vgl-cold-replay": {
+      "repo": "vgl-cold-replay",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "wink-observatory": {
+      "repo": "wink-observatory",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    },
+    "yarqa": {
+      "repo": "yarqa",
+      "archived": false,
+      "secret_scanning": "enabled",
+      "push_protection": "enabled",
+      "api_status": "ok"
+    }
+  },
+  "waivers": {
+    "count": 6,
+    "expiries": [
+      "2027-03-01T21:22:28Z"
+    ],
+    "ids": [
+      "lap72f-w1",
+      "lap72f-w2",
+      "lap72f-w3",
+      "lap72f-w4",
+      "lap72f-w5",
+      "lap72f-w6"
+    ]
+  },
+  "frontier_main_sha": "089d8e49e76233478c491b44a1b2a79568012b4b",
+  "expected_main_sha": "089d8e49e76233478c491b44a1b2a79568012b4b",
+  "blocking_reasons": [],
+  "disclosures": [
+    "read-only rescan; zero estate mutations this lap",
+    "scope gap: 99 org repos sit outside the 100-repo secrets-gate denominator; disclosed, not verified; extending coverage is owner-gated scope expansion",
+    "org inventory growth 196 to 199 vs sibling audit (type=all enumeration)",
+    "the 99 out-of-scope repos carry no measured controls in this or prior secrets receipts",
+    "secrets alert re-measure is NOT_DUE per Kimi guard 5; prior verdicts stand unaltered",
+    "baseline secrets verdict PASS_WITH_WAIVERS stands; this gate verifies configuration drift only"
+  ],
+  "verdict": "IN_SYNC_WITH_SCOPE_DRIFT"
+}
