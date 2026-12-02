@@ -16,11 +16,12 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from governance.secrets_hygiene import (  # noqa: E402
     GATE_ID,
-    POLICY_VERSION,
     SCHEMA_VERSION,
+    POLICY_VERSION,
     SecretsRefusal,
     VERDICT_FAIL,
     VERDICT_PASS,
+    VERDICT_PASS_WITH_WAIVERS,
     VERDICT_UNKNOWN,
     estate_verdict,
     load_patterns,
@@ -224,6 +225,87 @@ class ReceiptValidationTests(unittest.TestCase):
         obj["pattern_set_sha256"] = digest
         with self.assertRaises(SecretsRefusal):
             validate_receipt(obj, PATTERNS_PATH)
+
+class WaiverTests(unittest.TestCase):
+    def entry(self, alerts, **kw):
+        base = {"repo": "r", "scan_capability": "enabled", "api_status": "ok",
+                "api_complete": True, "alerts": alerts, "alert_total": len(alerts)}
+        base.update(kw)
+        return base
+
+    def waiver(self, wid="w1", repo="r", number=1, st="stripe_api_key"):
+        return {"waiver_id": wid, "repo": repo, "alert_number": number,
+                "secret_type": st, "status": "active",
+                "created_at": "2026-12-02T00:00:00Z",
+                "expires_at": "2027-03-02T00:00:00Z",
+                "provenance": {"owner_directive_verbatim": "GO ON ALL OF THEM",
+                               "approvers": ["stephenlutar2-hash"]}}
+
+    def test_open_alert_never_waivable(self):
+        w = self.waiver(st="stripe_api_key")
+        rv = repo_verdict(self.entry([{"number": 1, "secret_type": "stripe_api_key",
+                                        "state": "open", "resolution": None}]), waivers=[w])
+        self.assertEqual(rv["verdict"], VERDICT_FAIL)
+
+    def test_blocking_resolution_never_waivable(self):
+        w = self.waiver(st="stripe_api_key")
+        rv = repo_verdict(self.entry([{"number": 1, "secret_type": "stripe_api_key",
+                                        "state": "resolved", "resolution": "revoked"}]), waivers=[w])
+        self.assertEqual(rv["verdict"], VERDICT_FAIL)
+
+    def test_valid_waiver_gives_pass_with_waivers_not_pass(self):
+        from datetime import datetime, timezone
+        w = self.waiver()
+        rv = repo_verdict(self.entry([{"number": 1, "secret_type": "stripe_api_key",
+                                        "state": "resolved", "resolution": "used_in_tests"}]),
+                          waivers=[w],
+                          now=datetime(2026, 12, 3, tzinfo=timezone.utc))
+        self.assertEqual(rv["verdict"], VERDICT_PASS_WITH_WAIVERS)
+        self.assertEqual(rv["waived"][0]["waiver_id"], "w1")
+
+    def test_expired_waiver_fails_closed(self):
+        from datetime import datetime, timezone
+        w = self.waiver()
+        rv = repo_verdict(self.entry([{"number": 1, "secret_type": "stripe_api_key",
+                                        "state": "resolved", "resolution": "false_positive"}]),
+                          waivers=[w],
+                          now=datetime(2027, 6, 1, tzinfo=timezone.utc))
+        self.assertEqual(rv["verdict"], VERDICT_FAIL)
+
+    def test_scope_mismatch_not_applied(self):
+        w = self.waiver(repo="other")
+        rv = repo_verdict(self.entry([{"number": 1, "secret_type": "stripe_api_key",
+                                        "state": "resolved", "resolution": "false_positive"}]), waivers=[w])
+        self.assertEqual(rv["verdict"], VERDICT_FAIL)
+
+    def test_orphaned_waiver_fails_estate(self):
+        from datetime import datetime, timezone
+        w = self.waiver(repo="nowhere")
+        entry = self.entry([], repo="r")
+        result = estate_verdict([entry], waivers=[w],
+                                now=datetime(2026, 12, 3, tzinfo=timezone.utc))
+        self.assertEqual(result["verdict"], VERDICT_FAIL)
+        self.assertIn("ORPHANED_WAIVERS:w1", result["blocking_reasons"][0])
+
+    def test_estate_pass_with_waivers_never_collapsed(self):
+        from datetime import datetime, timezone
+        w = self.waiver()
+        entry = self.entry([{"number": 1, "secret_type": "stripe_api_key",
+                              "state": "resolved", "resolution": "used_in_tests"}])
+        result = estate_verdict([entry], waivers=[w],
+                                now=datetime(2026, 12, 3, tzinfo=timezone.utc))
+        self.assertEqual(result["verdict"], VERDICT_PASS_WITH_WAIVERS)
+
+    def test_malformed_waiver_refused(self):
+        import tempfile
+        bad = {"waivers": [{"waiver_id": "x", "repo": "r"}]}
+        import governance.secrets_hygiene as sh
+        with tempfile.TemporaryDirectory() as tmp:
+            p2 = os.path.join(tmp, "w.json")
+            with open(p2, "w", encoding="utf-8") as fh:
+                json.dump(bad, fh)
+            with self.assertRaises(SecretsRefusal):
+                sh.load_waivers(p2)
 
 
 if __name__ == "__main__":

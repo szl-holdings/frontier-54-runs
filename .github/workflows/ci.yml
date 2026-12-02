@@ -40,4 +40,4 @@ jobs:
       - name: Secrets self-scan of tracked tree
         run: python -m governance.secrets_hygiene --scan-tree
       - name: Secrets receipt validation (valid is not clean)
-        run: python -m governance.secrets_hygiene --validate-receipt governance/receipts/secrets-estate-20261201.json
+        run: python -m governance.secrets_hygiene --validate-receipt governance/receipts/secrets-estate-20261202.json
