@@ -49,3 +49,26 @@ from the tree. The executor cannot approve its own finding.
   API authenticity and freshness.
 - api_complete is page-count-based (per_page=100); repos with more than
   100 alerts of a state would be marked incomplete, fail-closed.
+
+## LAP 72-F v2: owner-signed waivers, push protection, receipt v2
+
+Policy version lap72-f-v2 (Kimi Pro design receipt kimi_l72_design.json,
+response_sha256 b5398b765e9d4545a5a38a68784b0f8983647c1784cb846cbe5a772bc9b7).
+
+* Waivers: governance/waivers/secrets-waivers-20261202.json. One waiver per
+  repo + alert_number + secret_type (GitHub lookup key). Fail closed on
+  expired, malformed, out-of-scope, or orphaned waivers. Open alerts are
+  never waivable. Waived verdicts are PASS_WITH_WAIVERS, never collapsed
+  to PASS.
+* Waiver disclosure (verbatim): the gate does not assert that no credential
+  exposure occurred; it records owner-approved, time-limited acceptance.
+  No independent liveness check was performed; any waived credential later
+  found live must be revoked and rotated immediately.
+* Push protection: enabled and verified via the GitHub API on every
+  non-archived repo. Archived repos are read-only and stay owner-gated.
+  Honest counts: targeted 100, enabled and verified 93, skipped archived 7.
+* Receipt v2: governance/receipts/secrets-estate-20261202.json carries
+  per-alert references (number, secret_type, state, resolution; never
+  secret values), waiver application, and push-protection counts. The v1
+  receipt is kept immutable as history. CI validates the v2 receipt;
+  valid is not clean.
