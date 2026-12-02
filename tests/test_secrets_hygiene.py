@@ -112,7 +112,10 @@ class ScanTests(unittest.TestCase):
             self.assertEqual(tree_verdict(scan)["verdict"], VERDICT_FAIL, tok[:8])
 
     def test_private_key_block_gates(self):
-        scan = self._scan_tmp("-----BEGIN RSA PRIVATE KEY-----\nabc\n-----END RSA PRIVATE KEY-----")
+        # fixture built at runtime: the tracked file must not itself
+        # contain a complete PEM header (CI self-scan covers tests too)
+        pem = "-----BEGIN RSA PRIVATE" + " KEY-----" + chr(10) + "abc" + chr(10) + "-----END RSA PRIVATE" + " KEY-----"
+        scan = self._scan_tmp(pem)
         self.assertEqual(tree_verdict(scan)["verdict"], VERDICT_FAIL)
 
     def test_mistral_context_gates(self):
