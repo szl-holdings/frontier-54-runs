@@ -37,3 +37,7 @@ jobs:
           PY
       - name: Run FA4/TK portability contract tests
         run: python -I -B -m unittest discover -s tests -v
+      - name: Secrets self-scan of tracked tree
+      - name: Secrets receipt validation (valid is not clean)
+        run: python -m governance.secrets_hygiene --validate-receipt governance/receipts/secrets-estate-20261201.json
+        run: python -m governance.secrets_hygiene --scan-tree
