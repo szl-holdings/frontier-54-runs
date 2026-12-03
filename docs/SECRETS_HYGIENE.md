@@ -72,3 +72,14 @@ response_sha256 b5398b765e9d4545a5a38a68784b0f8983647c1784cb846cbe5a772bc9b7).
   secret values), waiver application, and push-protection counts. The v1
   receipt is kept immutable as history. CI validates the v2 receipt;
   valid is not clean.
+
+## LAP 74-F re-measure (receipt v3)
+
+Per Kimi Pro ruling NEXT_WORK_LAP74_SECRETS_EXPANSION, the secrets alert
+re-measure completed BEFORE any expansion mutation: receipt
+governance/receipts/secrets-estate-20261203.json (run
+lap74f-remeasure-20261203T021712Z): identical 6 resolved alerts as the
+v2 receipt, 0 open, delta NONE, verdict PASS_WITH_WAIVERS (97 PASS,
+3 PASS_WITH_WAIVERS, 6 waived, 0 orphaned). CI validates this receipt;
+the v1 and v2 receipts are immutable history. Expansion coverage is
+receipted separately under governance/secrets_expansion.py.
