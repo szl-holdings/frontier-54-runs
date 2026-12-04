@@ -1,0 +1,1770 @@
+{
+  "schema_version": 1,
+  "gate_id": "szl-cohort-alerts-v1",
+  "policy_version": "lap75-f-v1",
+  "run_id": "lap75f-measure-20261204T172035Z",
+  "inventory": {
+    "org_total": 200,
+    "cohort_total": 100,
+    "cohort_definition": "szl-holdings org repos outside the 100-repo secrets-gate baseline (secrets-estate-20261202.json)",
+    "archived": [
+      "a-11-oy.github.io",
+      "developers",
+      "docs-site",
+      "evidence-typed-formula-governance",
+      "fail-closed-governed-ai-services",
+      "governed-inference-meter",
+      "khipu-lab",
+      "khipu-pages",
+      "lean-kernel",
+      "ouroboros",
+      "szl-cookbook",
+      "szl-experiments",
+      "szl-fleet-overlay",
+      "szl-formula-ledger",
+      "szl-governed-norm",
+      "szl-kernels-live",
+      "szl-organ-integrity",
+      "szl-otel-mesh",
+      "szl-telemetry",
+      "szl-uds-deployment",
+      "warhacker-demo"
+    ],
+    "non_archived": 79,
+    "ghsa": [],
+    "alert_measurable": 100
+  },
+  "measurement": {
+    "measured_ok": [
+      "ChaskaLLM",
+      "YARQA-ATTN",
+      "a-11-oy.github.io",
+      "a11oy-factory",
+      "a11oy-ghsa-hch6-g4gg-wvv2",
+      "aifor-science-protocol",
+      "ayllu-hf-space",
+      "ci-witness-action",
+      "david-leads",
+      "developers",
+      "docs-site",
+      "evidence-studio",
+      "evidence-typed-formula-governance",
+      "fail-closed-governed-ai-services",
+      "formal-ai-underwriting",
+      "frontier-bench",
+      "frontier-compass",
+      "gdw-frontier",
+      "governance-as-code",
+      "governed-inference-meter",
+      "governed-receipt-spec",
+      "hatun-mcp",
+      "immune",
+      "khipu-lab",
+      "khipu-pages",
+      "killinchu-ghsa-x4vh-8v6w-fg2m",
+      "lean-kernel",
+      "lip-core",
+      "lutar-lean",
+      "lyte-lattice",
+      "lyte-services",
+      "ouroboros",
+      "pitch-collateral",
+      "puriq-live",
+      "quant-curve",
+      "registry-mirror",
+      "retrieval-bench",
+      "scientific-evidence-gate",
+      "sda",
+      "szl-billing",
+      "szl-block-kv",
+      "szl-blocked",
+      "szl-build-env",
+      "szl-calibration",
+      "szl-constellation",
+      "szl-cookbook",
+      "szl-crosscheck",
+      "szl-defensive-control-plane",
+      "szl-doctrine",
+      "szl-drift",
+      "szl-eclipse",
+      "szl-energy-attest",
+      "szl-engine-bench",
+      "szl-estate-os",
+      "szl-evidence-litellm",
+      "szl-evidence-mandate",
+      "szl-experiments",
+      "szl-fleet-overlay",
+      "szl-formula-ledger",
+      "szl-frontier",
+      "szl-gov",
+      "szl-governed-norm",
+      "szl-govsign",
+      "szl-guardrail-receipt",
+      "szl-hf-frontier",
+      "szl-holdings.github.io",
+      "szl-kernels-live",
+      "szl-lambda-gate",
+      "szl-maskmod",
+      "szl-mesh",
+      "szl-nemo",
+      "szl-openshell-receipts",
+      "szl-org-health",
+      "szl-organ-integrity",
+      "szl-otel-mesh",
+      "szl-papers",
+      "szl-pin",
+      "szl-platform",
+      "szl-quant-bench",
+      "szl-real-estate",
+      "szl-receipt-attn",
+      "szl-retrieval-bench",
+      "szl-safe-stack",
+      "szl-science-forum-corpus",
+      "szl-serve",
+      "szl-showcase",
+      "szl-skills",
+      "szl-skills-ghsa-7gvv-whrr-6q3x",
+      "szl-sovereign-os",
+      "szl-substrate",
+      "szl-telemetry",
+      "szl-uds-deployment",
+      "szl-v14",
+      "szl-vertical-forge",
+      "szl-wave1-report",
+      "the-grid",
+      "uds-bundles",
+      "vertical-services",
+      "vsp-otel",
+      "warhacker-demo"
+    ],
+    "api_errors": [],
+    "open_total": 0,
+    "resolved_total": 0,
+    "scope_hash": "60a3bb846f6ce278579ca2981a3ce705a01699a3bb132bc80ff6c52519734845"
+  },
+  "repos": {
+    "a-11-oy.github.io": {
+      "repo": "a-11-oy.github.io",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "ChaskaLLM": {
+      "repo": "ChaskaLLM",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "YARQA-ATTN": {
+      "repo": "YARQA-ATTN",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "a11oy-factory": {
+      "repo": "a11oy-factory",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "aifor-science-protocol": {
+      "repo": "aifor-science-protocol",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "a11oy-ghsa-hch6-g4gg-wvv2": {
+      "repo": "a11oy-ghsa-hch6-g4gg-wvv2",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "ayllu-hf-space": {
+      "repo": "ayllu-hf-space",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "ci-witness-action": {
+      "repo": "ci-witness-action",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "david-leads": {
+      "repo": "david-leads",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "developers": {
+      "repo": "developers",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "docs-site": {
+      "repo": "docs-site",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "evidence-studio": {
+      "repo": "evidence-studio",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "evidence-typed-formula-governance": {
+      "repo": "evidence-typed-formula-governance",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "fail-closed-governed-ai-services": {
+      "repo": "fail-closed-governed-ai-services",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "formal-ai-underwriting": {
+      "repo": "formal-ai-underwriting",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "frontier-bench": {
+      "repo": "frontier-bench",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "frontier-compass": {
+      "repo": "frontier-compass",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "gdw-frontier": {
+      "repo": "gdw-frontier",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "governance-as-code": {
+      "repo": "governance-as-code",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "governed-inference-meter": {
+      "repo": "governed-inference-meter",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "governed-receipt-spec": {
+      "repo": "governed-receipt-spec",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "immune": {
+      "repo": "immune",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "hatun-mcp": {
+      "repo": "hatun-mcp",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "khipu-lab": {
+      "repo": "khipu-lab",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "khipu-pages": {
+      "repo": "khipu-pages",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "killinchu-ghsa-x4vh-8v6w-fg2m": {
+      "repo": "killinchu-ghsa-x4vh-8v6w-fg2m",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "lean-kernel": {
+      "repo": "lean-kernel",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "lip-core": {
+      "repo": "lip-core",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "lyte-lattice": {
+      "repo": "lyte-lattice",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "lutar-lean": {
+      "repo": "lutar-lean",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "lyte-services": {
+      "repo": "lyte-services",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "ouroboros": {
+      "repo": "ouroboros",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "pitch-collateral": {
+      "repo": "pitch-collateral",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "puriq-live": {
+      "repo": "puriq-live",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "quant-curve": {
+      "repo": "quant-curve",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "registry-mirror": {
+      "repo": "registry-mirror",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "retrieval-bench": {
+      "repo": "retrieval-bench",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "scientific-evidence-gate": {
+      "repo": "scientific-evidence-gate",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "sda": {
+      "repo": "sda",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-billing": {
+      "repo": "szl-billing",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-block-kv": {
+      "repo": "szl-block-kv",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-blocked": {
+      "repo": "szl-blocked",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-build-env": {
+      "repo": "szl-build-env",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-calibration": {
+      "repo": "szl-calibration",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-constellation": {
+      "repo": "szl-constellation",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-cookbook": {
+      "repo": "szl-cookbook",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-crosscheck": {
+      "repo": "szl-crosscheck",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-defensive-control-plane": {
+      "repo": "szl-defensive-control-plane",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-doctrine": {
+      "repo": "szl-doctrine",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-drift": {
+      "repo": "szl-drift",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-eclipse": {
+      "repo": "szl-eclipse",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-energy-attest": {
+      "repo": "szl-energy-attest",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-engine-bench": {
+      "repo": "szl-engine-bench",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-estate-os": {
+      "repo": "szl-estate-os",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-evidence-mandate": {
+      "repo": "szl-evidence-mandate",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-evidence-litellm": {
+      "repo": "szl-evidence-litellm",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-experiments": {
+      "repo": "szl-experiments",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-formula-ledger": {
+      "repo": "szl-formula-ledger",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-fleet-overlay": {
+      "repo": "szl-fleet-overlay",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-frontier": {
+      "repo": "szl-frontier",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-gov": {
+      "repo": "szl-gov",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-governed-norm": {
+      "repo": "szl-governed-norm",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-govsign": {
+      "repo": "szl-govsign",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-guardrail-receipt": {
+      "repo": "szl-guardrail-receipt",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-hf-frontier": {
+      "repo": "szl-hf-frontier",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-holdings.github.io": {
+      "repo": "szl-holdings.github.io",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-kernels-live": {
+      "repo": "szl-kernels-live",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-lambda-gate": {
+      "repo": "szl-lambda-gate",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-maskmod": {
+      "repo": "szl-maskmod",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-mesh": {
+      "repo": "szl-mesh",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-nemo": {
+      "repo": "szl-nemo",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-openshell-receipts": {
+      "repo": "szl-openshell-receipts",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-organ-integrity": {
+      "repo": "szl-organ-integrity",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-org-health": {
+      "repo": "szl-org-health",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-pin": {
+      "repo": "szl-pin",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-papers": {
+      "repo": "szl-papers",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-otel-mesh": {
+      "repo": "szl-otel-mesh",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-platform": {
+      "repo": "szl-platform",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-quant-bench": {
+      "repo": "szl-quant-bench",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-real-estate": {
+      "repo": "szl-real-estate",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-retrieval-bench": {
+      "repo": "szl-retrieval-bench",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-safe-stack": {
+      "repo": "szl-safe-stack",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-receipt-attn": {
+      "repo": "szl-receipt-attn",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-science-forum-corpus": {
+      "repo": "szl-science-forum-corpus",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-serve": {
+      "repo": "szl-serve",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-showcase": {
+      "repo": "szl-showcase",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-skills": {
+      "repo": "szl-skills",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-skills-ghsa-7gvv-whrr-6q3x": {
+      "repo": "szl-skills-ghsa-7gvv-whrr-6q3x",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-sovereign-os": {
+      "repo": "szl-sovereign-os",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-substrate": {
+      "repo": "szl-substrate",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-telemetry": {
+      "repo": "szl-telemetry",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-uds-deployment": {
+      "repo": "szl-uds-deployment",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-v14": {
+      "repo": "szl-v14",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-wave1-report": {
+      "repo": "szl-wave1-report",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "szl-vertical-forge": {
+      "repo": "szl-vertical-forge",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "the-grid": {
+      "repo": "the-grid",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "vertical-services": {
+      "repo": "vertical-services",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "uds-bundles": {
+      "repo": "uds-bundles",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "warhacker-demo": {
+      "repo": "warhacker-demo",
+      "archived": true,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "disabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    },
+    "vsp-otel": {
+      "repo": "vsp-otel",
+      "archived": false,
+      "settings": {
+        "secret_scanning": "enabled",
+        "push_protection": "enabled"
+      },
+      "api_status": "ok",
+      "api_complete": true,
+      "alerts_by_state": {
+        "open": 0,
+        "resolved": 0,
+        "total": 0
+      },
+      "alerts": []
+    }
+  },
+  "provenance": {
+    "owner_directive_verbatim": "execute unblock it now and exeucete https://mcp.desktopcommander.app/mcp DESKOTP COMMADNER IN WITH KIMI PRO THROUGH OLLAMA GET KIMI PRO DOIGN ALLT EH WORK OYPU CLEAN IT UP i give you guys green light go push the fronier nnow YOUR GREEN you are me handle it adn sing off for me if need be you are the owner go | reaffirmed 2026-12-04: green light",
+    "standq_id": "STANDQ-20261204-l75",
+    "nonce": "LAP75-NEXTWORK-20261204-9c41f7",
+    "scope_note": "Read-only first-ever alert measurement of the 99-repo expansion cohort under the standing owner green light. No mutation, no waiver, no owner-gated action exercised. Authorization is LAP75-specific and creates no blanket precedent. Settings receipts never imply alert state.",
+    "designer": "kimi-k3.1-pro:cloud",
+    "designer_sha256": "86eb8adb60d08431daecca284277df71a1ef402849c07c274c6a171db9bb657c",
+    "designer_receipt": "kimi_l75_nextwork.json",
+    "executor_role": "instrument and recorder"
+  },
+  "verdict": "MEASURED_CLEAN",
+  "blocking_reasons": [],
+  "disclosures": [
+    "this is the first-ever alert measurement of the cohort; the cohort previously had no measured alerts",
+    "settings enablement receipts never imply alert state, security cleanliness, credential validity, or waiver eligibility",
+    "3 GHSA advisory repos are platform-ineligible (HTTP 404), evidenced, excluded only from the alert denominator with full disclosure",
+    "21 archived cohort repos are included with read-only settings readback; the 28 archived push-protection debt (7 baseline + 21 cohort) remains owner-gated and unchanged",
+    "alert metadata only: no secret values are stored, printed, or collected",
+    "fail-closed: no verdict without complete measurement of every measurable repo",
+    "cohort drift disclosed: the org grew from 199 to 200 repos since LAP 74 (new repo lip-core), so the live cohort is 100, not 99; lip-core is measured read-only as part of the current live cohort and was outside the LAP 74 expansion scope",
+    "GHSA drift disclosed: LAP 74 recorded the 3 GHSA advisory repos as platform-ineligible (HTTP 404); at this run they responded normally, with settings showing secret scanning and push protection enabled, a platform-side change between 2026-12-03 and 2026-12-04; they are measured like every other repo and never forced into the prior exception schema",
+    "measurement result: 0 open and 0 resolved alerts across all 100 cohort repos; secret scanning enabled 100/100, push protection enabled 79/100 (21 archived repos remain owner-gated read-only)"
+  ]
+}
