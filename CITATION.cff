@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "frontier-54-runs"
+abstract: "GitHub home of the SZL x Vidal-Gadea (Andres) protocol collaboration evidence: mirror of HF dataset SZLHOLDINGS/frontier-54-runs (collaboration/ + lean/) + sprint inventory snapshots. HF main = write-locked system of record; this is the public GitHub push."
+type: software
+authors:
+  - name: "SZL Holdings"
+repository-code: "https://github.com/szl-holdings/frontier-54-runs"
+license: Apache-2.0

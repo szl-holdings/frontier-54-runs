@@ -7,6 +7,10 @@ public. The Hugging Face dataset [SZLHOLDINGS/frontier-54-runs](https://huggingf
 is the write-locked system of record for run data; this repo is the
 protocol-facing public push of everything the collaboration needs.
 
+## Scope and data boundary
+
+The excerpt states no clinical, patient-data, PHI, or synthetic-only policy; whether the repository is non-clinical is UNKNOWN. The Hugging Face dataset `SZLHOLDINGS/frontier-54-runs` is the write-locked system of record for run data; this repository is the protocol-facing public push of the collaboration evidence.
+
 ## What is in here
 
 - **collaboration/** — byte-exact mirror of the HF dataset's collaboration/
@@ -50,3 +54,12 @@ independent digest recomputation (3/3 REPRODUCED).
 
 Apache-2.0 · SZL Holdings · Stephen P. Lutar · ORCID 0009-0001-0110-4173
 
+
+
+
+## What this is NOT
+
+- It is not the write-locked system of record for run data; that role belongs to the Hugging Face dataset `SZLHOLDINGS/frontier-54-runs`.
+- `battery_admissible: false` is not a pass; it is reported as coded, and the broken control failed 0 rules against a pre-declared must-fail.
+- The 16x figure is not training speed or a model-quality improvement; it is a measured 21.9% capture rate versus a stated floor.
+- Records are not edited; they are superseded under clause 10.2.
