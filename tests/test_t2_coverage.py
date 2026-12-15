@@ -4,6 +4,7 @@ validation of the committed measured receipt. No manufactured green:
 a writable gap must compute FAIL whether it is fixable or blocked, and a
 corrupted receipt must be refused, never silently passed."""
 import hashlib
+import json
 import os
 import sys
 import unittest
@@ -29,6 +30,16 @@ from governance.t2_coverage import (  # noqa: E402
 REPO_ROOT = os.path.join(os.path.dirname(__file__), "..")
 RECEIPT_PATH = os.path.join(REPO_ROOT, "governance", "receipts",
                             "t2-coverage-20261201.json")
+
+
+PIN_PATH = os.path.join(REPO_ROOT, "governance", "pins", "template-pin-20261215.json")
+HISTORICAL_RECEIPT_SHA256 = "52c37fe216255cd79840a5447ac234dfa79f077b5e398c0e1869ce6013615cf0"
+HISTORICAL_SECURITY_SHA256 = "723e21aad82c0b62fbecf8050af5ff8a21fef623708e5e81bf3b7ce0d8afeca0"
+
+
+def lf_sha256(path):
+    with open(path, "rb") as fh:
+        return hashlib.sha256(fh.read().replace(b"\r\n", b"\n")).hexdigest()
 
 
 def row(name="r", archived=False, security=True, codeowners=True,
@@ -135,19 +146,28 @@ class CommittedReceiptTests(unittest.TestCase):
         # stored verdict must equal the recomputed one (no drift)
         self.assertEqual(obj["verdict"], computed["verdict"])
 
-    def test_receipt_template_matches_landed_pattern(self):
-        # the receipt must reference the exact landed frontier-54-runs
-        # pattern files still present at the repo root
+    def test_historical_receipt_is_unmodified_evidence(self):
+        # The 2026-12-01 receipt is a historical measurement. It must stay
+        # byte-identical (LF-normalized): a template change is recorded in a
+        # new pin, never by rewriting this receipt.
+        self.assertEqual(lf_sha256(RECEIPT_PATH), HISTORICAL_RECEIPT_SHA256)
         obj, _ = load_receipt(RECEIPT_PATH)
+        self.assertEqual(obj["template"]["security_sha256"], HISTORICAL_SECURITY_SHA256)
+
+    def test_current_pin_matches_landed_pattern(self):
         # LAP68 doctrine: pin the committed blob semantics, not CRLF-smudged
-        # worktree bytes (core.autocrlf on Windows); LF-normalized worktree
-        # bytes equal the committed blob content, and are byte-exact on CI.
-        def lf_sha256(path):
-            with open(path, "rb") as fh:
-                return hashlib.sha256(fh.read().replace(b"\r\n", b"\n")).hexdigest()
-        self.assertEqual(obj["template"]["security_sha256"],
+        # worktree bytes. The current pin supersedes the historical receipt's
+        # template digests; any later SECURITY.md or CODEOWNERS change fails
+        # here until a new, approved pin is recorded.
+        with open(PIN_PATH, "r", encoding="utf-8") as fh:
+            pin = json.load(fh)
+        self.assertEqual(pin["supersedes"]["receipt"], "governance/receipts/t2-coverage-20261201.json")
+        self.assertEqual(pin["supersedes"]["security_sha256"], HISTORICAL_SECURITY_SHA256)
+        self.assertEqual(pin["change"]["commit"], "3abcfa3a44f4322717823a0c19b8e4c73d07916d")
+        self.assertEqual(pin["approval"]["at"], "2026-12-15T08:03:00-05:00")
+        self.assertEqual(pin["template"]["security_sha256"],
                          lf_sha256(os.path.join(REPO_ROOT, "SECURITY.md")))
-        self.assertEqual(obj["template"]["codeowners_sha256"],
+        self.assertEqual(pin["template"]["codeowners_sha256"],
                          lf_sha256(os.path.join(REPO_ROOT, "CODEOWNERS")))
 
 

@@ -1,0 +1,25 @@
+{
+  "schema": "t2-template-pin/v1",
+  "pinned_utc": "2026-12-15T13:10:00Z",
+  "scope": "Current LF-normalized sha256 of the repo-root SECURITY.md and CODEOWNERS. This pin SUPERSEDES the template digests in governance/receipts/t2-coverage-20261201.json for the 'landed pattern' check only. That receipt is a historical 2026-12-01 measurement and is left byte-identical.",
+  "template": {
+    "security_sha256": "7878476b788dec3fc37765f506c70e022fe09235680dc54a95d6ec44299c865c",
+    "codeowners_sha256": "5e0886cb0998da3baa0bc541053778c3f145be7f54f955483cbf3873a9d16939"
+  },
+  "supersedes": {
+    "receipt": "governance/receipts/t2-coverage-20261201.json",
+    "security_sha256": "723e21aad82c0b62fbecf8050af5ff8a21fef623708e5e81bf3b7ce0d8afeca0",
+    "codeowners_sha256": "5e0886cb0998da3baa0bc541053778c3f145be7f54f955483cbf3873a9d16939"
+  },
+  "change": {
+    "commit": "3abcfa3a44f4322717823a0c19b8e4c73d07916d",
+    "summary": "Direct push on 2026-12-12 added a 'Reporting a Vulnerability' section (security@szlholdings.com and the repo's private advisory form) to SECURITY.md. It had no PR review at the time."
+  },
+  "approval": {
+    "by": "Stephen Lutar",
+    "at": "2026-12-15T08:03:00-05:00",
+    "decision": "Keep it and update the pinned hash",
+    "recorded_by": "Kallpa"
+  },
+  "rule": "Any later change to SECURITY.md or CODEOWNERS fails tests/test_t2_coverage.py until a new pin file is recorded here with its own approval."
+}
